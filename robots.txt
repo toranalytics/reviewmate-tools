@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toranalytics.github.io/reviewmate-tools/sitemap.xml
